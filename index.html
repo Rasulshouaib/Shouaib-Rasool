@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shouaib Rasool — video editor for social media, ads, brand films and documentaries.">
+  <title>Shouaib Rasool — Video Editor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <nav class="nav">
+    <a class="brand" href="#top" aria-label="Home">SR<span>.</span></a>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Available for projects</p>
+        <h1>Stories that<br><em>move.</em></h1>
+        <p class="hero-description">Video editor & filmmaker crafting scroll-stopping content for brands and social platforms.</p>
+        <a class="primary-button" href="#work">View my work <span>↘</span></a>
+      </div>
+      <div class="hero-mark" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="reel"><span>SR</span></div>
+      </div>
+    </section>
+
+    <section class="work" id="work">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span></span> Selected work</p>
+          <h2>Featured projects</h2>
+        </div>
+        <p>2025 — 2026</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project featured">
+          <button class="video-card" data-drive="1Yl2B2jkTVt7QAjkFqFawLdtc1Wye3PV6" aria-label="Play Behind the Beats">
+            <div class="card-bg behind"></div>
+            <div class="play"><span>▶</span></div>
+            <div class="project-meta">
+              <span>01 / Documentary</span>
+              <h3>Behind the Beats</h3>
+            </div>
+          </button>
+          <div class="project-details">
+            <p>A documentary exploring music culture in Gilgit Baltistan — shot and edited by me.</p>
+            <span>Direction · Cinematography · Edit</span>
+          </div>
+        </article>
+
+        <article class="project">
+          <button class="video-card" data-drive="1Izps4an24YIPt8BT92i5VGDx_oUjbY9Q" aria-label="Play Aesthetic Clinic Ad">
+            <div class="card-bg clinic"></div>
+            <div class="play"><span>▶</span></div>
+            <div class="project-meta">
+              <span>02 / Brand Film</span>
+              <h3>Aesthetic Clinic</h3>
+            </div>
+          </button>
+          <div class="project-details">
+            <p>A polished promotional advert created for an aesthetic clinic.</p>
+            <span>Commercial · Post-production</span>
+          </div>
+        </article>
+
+        <article class="project">
+          <button class="video-card" data-drive="1jV0PrN2CxfGCLPGTI6zfyXsEi4wE_sUd" aria-label="Play testimonial video">
+            <div class="card-bg testimonial"></div>
+            <div class="play"><span>▶</span></div>
+            <div class="project-meta">
+              <span>03 / Testimonial</span>
+              <h3>Client Story</h3>
+            </div>
+          </button>
+          <div class="project-details">
+            <p>A focused testimonial video designed to build trust and tell a real client story.</p>
+            <span>Interview · Storytelling · Edit</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <p class="eyebrow"><span></span> About me</p>
+      <div class="about-layout">
+        <h2>I turn raw footage into <em>meaningful moments.</em></h2>
+        <div class="about-copy">
+          <p>I’m Shouaib Rasool, a video editor and filmmaker creating engaging visual stories for social media, advertising, brands and documentary projects.</p>
+          <div class="skills">
+            <span>Reels & Shorts</span>
+            <span>Brand Ads</span>
+            <span>Documentaries</span>
+            <span>Testimonial Videos</span>
+            <span>Color Grading</span>
+            <span>Sound Design</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="eyebrow"><span></span> Let’s create together</p>
+      <h2>Have a project<br>in mind?</h2>
+      <a class="contact-link" href="mailto:shouaibdiram@gmail.com">shouaibdiram@gmail.com <span>↗</span></a>
+      <a class="instagram" href="https://www.instagram.com/rasul.shouaib" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Shouaib Rasool</p>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <dialog class="video-modal">
+    <button class="modal-close" aria-label="Close video">×</button>
+    <div class="video-wrap"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
